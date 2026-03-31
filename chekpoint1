@@ -1,0 +1,23 @@
+import random
+
+numero = random.randint(1,100)
+tentativas = 0
+
+while True:
+    print("adivinhe o numero")
+    S_numero = int(input("qual o numero: "))
+
+    if(S_numero < numero ):
+        print("é maior")
+        tentativas+=1
+    elif(S_numero > numero):
+        print("é menor")
+        tentativas+=1
+    elif(S_numero == numero):
+        print("voce acertou")
+        tentativas+=1
+        break
+print(f"voce acertou em {tentativas} tentativas")    
+
+
+    
